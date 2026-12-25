@@ -25,6 +25,18 @@ I'm an **Information Technology undergraduate at IIEST Shibpur** and a former **
 
 <table align="center" width="100%">
   <tr>
+    <td colspan="2" valign="top">
+      <h3 align="center">🛰️ <a href="https://github.com/Aparup2139/BMD-CD_Remote_Sensing_Change_Detection">BMD-CD: Remote Sensing Change Detection</a></h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
+        <img src="https://img.shields.io/badge/WACV_2027-58A6FF?style=flat-square" alt="WACV 2027" />
+        <a href="https://arxiv.org/abs/2609.27149"><img src="https://img.shields.io/badge/arXiv-2609.27149-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv 2609.27149" /></a>
+      </p>
+      <p align="center">Finds what changed between two satellite or aerial images, using a Mamba model and a short diffusion process — 93.7 F1 on LEVIR-CD, the highest of the 21 methods in our comparison.</p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3 align="center">💰 <a href="https://github.com/Aparup2139/Finance-Tracker">Finance Tracker</a></h3>
       <p align="center">
